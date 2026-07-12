@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Coordinador principal del proyecto.
+  "default_agent": "carculture",
+
+  // Evita compartir conversaciones accidentalmente.
+  "share": "disabled",
+
+  // Reglas globales mínimas. Los agentes pueden restringirlas aún más.
+  "permission": {
+    "read": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.env.example": "allow"
+    },
+    "external_directory": "ask",
+    "doom_loop": "ask"
+  }
+}
